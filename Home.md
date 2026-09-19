@@ -1,5 +1,7 @@
 # Limen-Capital Wiki
 
+[![DeepWiki](https://deepwiki.com/badge.svg)](https://app.devin.ai/org/your-organization-d33af45a/wiki/rmems/Limen-Capital?branch=main)
+
 Experimental SNN-HFT research stack: **Julia neuromorphic strategy (brain)** +
 **Rust deterministic execution (muscle)**.
 
