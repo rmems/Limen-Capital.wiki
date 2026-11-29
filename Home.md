@@ -1,6 +1,8 @@
-![Limen-Capital banner](images/banner.jpg)
-
 # Limen-Capital Wiki
+
+![A branching neuromorphic research trace aligned with a paper-simulation ledger and abstract market samples](assets/wiki-cover.png)
+
+*Wiki cover illustration by Codex (OpenAI).*
 
 [![DeepWiki](https://deepwiki.com/badge.svg)](https://app.devin.ai/org/your-organization-d33af45a/wiki/rmems/Limen-Capital?branch=main)
 
