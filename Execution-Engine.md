@@ -81,5 +81,10 @@ Neither is enabled by default ([`execution/Cargo.toml:11-18`](https://github.com
 
 ---
 *Last updated: 2026-10-15*
-*Updated by: Wiki Keeper (Grok Bot), written from the code*
 *Sources: tip `4e22070`; `execution/src/lib.rs`, `execution/src/kelly.rs`, `execution/src/main.rs`; metabolic-ledger `91822f8` `src/engine.rs`, `src/wallet.rs`*
+
+## Live execution status
+
+The checked-in limen-live binary refuses configurations with paper disabled. The separate venue, reconciled book, ledger bridge, durable state, and kill-switch code are present in the source tree. Their presence does not establish a live launch or a supervised soak. Use the linked release gates and security model as the operational status references. The Julia and ghost-ledger path remains a research workflow.
+
+[execution/src/bin/limen_live.rs](https://github.com/rmems/Limen-Capital/blob/7253c0defc1292982431ae7b04b5e522d37fb0a8/execution/src/bin/limen_live.rs) | [execution/src/live/live_book.rs](https://github.com/rmems/Limen-Capital/blob/7253c0defc1292982431ae7b04b5e522d37fb0a8/execution/src/live/live_book.rs) | [execution/src/live/ledger_bridge.rs](https://github.com/rmems/Limen-Capital/blob/7253c0defc1292982431ae7b04b5e522d37fb0a8/execution/src/live/ledger_bridge.rs) | [docs/live-runbook.md](https://github.com/rmems/Limen-Capital/blob/7253c0defc1292982431ae7b04b5e522d37fb0a8/docs/live-runbook.md) | [docs/SECURITY.md](https://github.com/rmems/Limen-Capital/blob/7253c0defc1292982431ae7b04b5e522d37fb0a8/docs/SECURITY.md)

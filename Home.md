@@ -6,7 +6,7 @@
 
 Experimental SNN-HFT research stack: a **Julia neuromorphic brain** plus a **Rust deterministic muscle**. The brain encodes market ticks into 28 spikes, runs a 4-lobe liquid-state reservoir (LiquidCortex when loadable, otherwise the in-tree 4 × 65,536-neuron `naut_core`), weights the lobes with NERO relevance, and publishes an 88-byte readout over ZMQ. The muscle maps that readout to a trade, applies confidence, Kelly-edge and max-size gates, and books paper fills in a `metabolic-ledger` ghost wallet.
 
-**Research only. It does not trade live capital and holds no exchange keys** ([`docs/SECURITY.md:1-20`](https://github.com/rmems/Limen-Capital/blob/4e22070da50e50b2139b866b507cce028667317a/docs/SECURITY.md#L1-L20)).
+**Live launch is blocked.** The checked-in binary rejects live mode. The Julia and ghost-ledger path remains for research. See [Execution Engine](Execution-Engine#live-execution-status).
 
 ## At a glance (tip `4e22070`)
 
@@ -45,5 +45,12 @@ Experimental SNN-HFT research stack: a **Julia neuromorphic brain** plus a **Rus
 
 ---
 *Last updated: 2026-10-15*
-*Updated by: Wiki Keeper (Grok Bot), written from the code*
 *Sources: tip `4e22070` (`4e22070da50e50b2139b866b507cce028667317a`)*
+
+## Latest documentation refresh
+
+- [Live execution status](Execution-Engine#live-execution-status)
+- [Devin DeepWiki](https://app.devin.ai/org/your-organization-d33af45a/wiki/rmems/Limen-Capital?branch=main)
+- [Repository revision reviewed](https://github.com/rmems/Limen-Capital/tree/7253c0defc1292982431ae7b04b5e522d37fb0a8)
+
+*Wiki updates by Codex (OpenAI).*
